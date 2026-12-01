@@ -1,5 +1,145 @@
 [
   {
+    "repo": "QWebMap",
+    "repo_url": "https://github.com/danzig666/QWebMap",
+    "name": "QWebMap",
+    "version": "4.61.4",
+    "description": "Publish a QGIS project as a fast web map that keeps its QGIS look: most QGIS symbology (patterns, SVG icons, marker lines, dashes, labels) is converted accurately to vector tiles, with a full web viewer and one-click publishing to Cloudflare R2 or other S3-compatible storage.",
+    "about": "QWebMap turns a QGIS project into a public web map that looks like it does in QGIS. Its core is an accurate converter of QGIS symbology to vector tiles and a MapLibre style: categorized, graduated and rule-based renderers, hatches, point/SVG pattern fills, gradient and shapeburst fills, marker lines at the QGIS positions, dashes, arrows, SVG and font markers, and labels in your own fonts; most of what the browser cannot draw natively is rendered by QGIS into sprites or pre-computed geometry, the rest is approximated or left out, and every export writes a fidelity report. Its Publish Web Map window builds vector tiles in one PMTiles archive (QGIS-accurate styling: marker-line positions, patterns, dashes, labels, with a fidelity report), raster layers as image tiles, an optional OpenStreetMap vector basemap or web (XYZ) basemaps, map themes as views and a full modern viewer (layers, legend, popups, search, filters, permalinks, measuring with snapping, printing). It publishes with verification to Cloudflare R2 or other S3-compatible storage at a stable address, and keeps all settings in the project. No map server needed. QWebMap is developed by Ábel Kőszeghy. It started as a fork of QGIS2VectorTiles by Jossef Kanter (https://github.com/GallPeters/QGIS2VectorTiles), whose converter is still its foundation; its Processing tool still exports a static vector tile package.",
+    "tags": [
+      "vector tile",
+      "vectortile",
+      "vector tiles",
+      "vectortiles",
+      "cartography",
+      "style",
+      "styles",
+      "tile"
+    ],
+    "qgis_min": "3.44",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/QWebMap",
+    "icon": "https://raw.githubusercontent.com/danzig666/QWebMap/main/icon.png",
+    "stars": 4,
+    "pushed": "2026-12-01",
+    "pushed_at": "2026-12-01T22:38:38Z",
+    "fork": {
+      "parent": "GallPeters/QGIS2VectorTiles",
+      "parent_url": "https://github.com/GallPeters/QGIS2VectorTiles",
+      "ahead": 795
+    },
+    "release": {
+      "tag": "v4.61.3",
+      "url": "https://github.com/danzig666/QWebMap/releases/download/v4.61.3/QWebMap-4.61.3.zip",
+      "is_zip": true
+    }
+  },
+  {
+    "repo": "qgis-plugin-action-locator",
+    "repo_url": "https://github.com/danzig666/qgis-plugin-action-locator",
+    "name": "Plugin Action Locator",
+    "version": "1.1.0",
+    "description": "Search and run installed plugin actions from the QGIS Locator bar.",
+    "about": "Adds \"plug\" and \"plg\" Locator filters that search every command exposed by your loaded plugins - in the Plugins menu (including nested submenus) and on plugin toolbars - and run the original action. Type \"plug buffer\" in the Locator (Ctrl+K) instead of hunting through menus. Works with QGIS 3 (Qt5) and QGIS 4 (Qt6).",
+    "tags": [
+      "locator",
+      "search",
+      "plugins",
+      "actions",
+      "productivity",
+      "keyboard",
+      "launcher",
+      "qt6"
+    ],
+    "qgis_min": "3.22",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/qgis-plugin-action-locator",
+    "icon": "https://raw.githubusercontent.com/danzig666/qgis-plugin-action-locator/main/icon.svg",
+    "stars": 0,
+    "pushed": "2026-12-01",
+    "pushed_at": "2026-12-01T15:30:36Z",
+    "fork": null,
+    "release": {
+      "tag": "v1.1.0",
+      "url": "https://github.com/danzig666/qgis-plugin-action-locator/releases/download/v1.1.0/plugin_action_locator-1.1.0.zip",
+      "is_zip": true
+    }
+  },
+  {
+    "repo": "qgis_layer_menu_rightclick",
+    "repo_url": "https://github.com/danzig666/qgis_layer_menu_rightclick",
+    "name": "Right Click Layer Details",
+    "version": "1.1.0",
+    "description": "Adds layer ID, data source, style and reload tools to the Layers panel right-click menu.",
+    "about": "Adds handy entries to the context menu of every layer in the Layers panel:\n- Copy Layer ID: copies the layer's internal ID to the clipboard.\n- Copy Layer Data Source: copies the layer's data source URI to the clipboard.\n- Paste Layer Data Source: points the layer at a new data source (pre-filled from the clipboard) while keeping its name, style and CRS.\n- Load QML Style: applies a .qml style file to the layer.\n- Reload Layer: re-opens the layer from its data source to pick up external changes.\nWorks with vector, raster, mesh, vector tile and point cloud layers. No toolbar or menu entries are added; everything lives in the layer right-click menu.",
+    "tags": [
+      "layer",
+      "layers",
+      "context menu",
+      "right click",
+      "datasource",
+      "data source",
+      "layer id",
+      "clipboard"
+    ],
+    "qgis_min": "3.16",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/qgis_layer_menu_rightclick",
+    "icon": "https://raw.githubusercontent.com/danzig666/qgis_layer_menu_rightclick/main/icon.png",
+    "stars": 0,
+    "pushed": "2026-12-01",
+    "pushed_at": "2026-12-01T14:16:43Z",
+    "fork": null,
+    "release": {
+      "tag": "v1.1.0",
+      "url": "https://github.com/danzig666/qgis_layer_menu_rightclick/releases/download/v1.1.0/qgis_layer_menu_rightclick.zip",
+      "is_zip": true
+    }
+  },
+  {
+    "repo": "pickLayer",
+    "repo_url": "https://github.com/danzig666/pickLayer",
+    "name": "pickLayer",
+    "version": "3.1",
+    "description": "pick to feature on map canvas to perform layer and feature commands",
+    "about": "The plugin allows to perform layer and features operations by a contextual menu clicking over features on map canvas. This is useful when many layers are loaded in the project and is difficult to find them in a crowded legend.",
+    "tags": [
+      "layer",
+      "active layer",
+      "functions",
+      "change",
+      "snap",
+      "properties",
+      "editing",
+      "hide"
+    ],
+    "qgis_min": "3.40",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/nlsfi/pickLayer",
+    "icon": "https://raw.githubusercontent.com/danzig666/pickLayer/main/pickLayer/resources/icons/pick_layer.svg",
+    "stars": 0,
+    "pushed": "2026-12-01",
+    "pushed_at": "2026-12-01T08:52:34Z",
+    "fork": {
+      "parent": "nlsfi/pickLayer",
+      "parent_url": "https://github.com/nlsfi/pickLayer",
+      "ahead": 11
+    },
+    "release": {
+      "tag": "v3.10.3",
+      "url": "https://github.com/danzig666/pickLayer/releases/download/v3.10.3/pickLayer-3.10.3.zip",
+      "is_zip": true
+    }
+  },
+  {
     "repo": "qgis-network-layer-recovery",
     "repo_url": "https://github.com/danzig666/qgis-network-layer-recovery",
     "name": "Network Layer Recovery",
@@ -29,43 +169,6 @@
     "release": {
       "tag": "v1.2.0",
       "url": "https://github.com/danzig666/qgis-network-layer-recovery/releases/download/v1.2.0/network_layer_recovery.zip",
-      "is_zip": true
-    }
-  },
-  {
-    "repo": "QWebMap",
-    "repo_url": "https://github.com/danzig666/QWebMap",
-    "name": "QWebMap",
-    "version": "4.61.3",
-    "description": "Publish a QGIS project as a fast web map that keeps its QGIS look: most QGIS symbology (patterns, SVG icons, marker lines, dashes, labels) is converted accurately to vector tiles, with a full web viewer and one-click publishing to Cloudflare R2 or other S3-compatible storage.",
-    "about": "QWebMap turns a QGIS project into a public web map that looks like it does in QGIS. Its core is an accurate converter of QGIS symbology to vector tiles and a MapLibre style: categorized, graduated and rule-based renderers, hatches, point/SVG pattern fills, gradient and shapeburst fills, marker lines at the QGIS positions, dashes, arrows, SVG and font markers, and labels in your own fonts; most of what the browser cannot draw natively is rendered by QGIS into sprites or pre-computed geometry, the rest is approximated or left out, and every export writes a fidelity report. Its Publish Web Map window builds vector tiles in one PMTiles archive (QGIS-accurate styling: marker-line positions, patterns, dashes, labels, with a fidelity report), raster layers as image tiles, an optional OpenStreetMap vector basemap or web (XYZ) basemaps, map themes as views and a full modern viewer (layers, legend, popups, search, filters, permalinks, measuring with snapping, printing). It publishes with verification to Cloudflare R2 or other S3-compatible storage at a stable address, and keeps all settings in the project. No map server needed. QWebMap is developed by Ábel Kőszeghy. It started as a fork of QGIS2VectorTiles by Jossef Kanter (https://github.com/GallPeters/QGIS2VectorTiles), whose converter is still its foundation; its Processing tool still exports a static vector tile package.",
-    "tags": [
-      "vector tile",
-      "vectortile",
-      "vector tiles",
-      "vectortiles",
-      "cartography",
-      "style",
-      "styles",
-      "tile"
-    ],
-    "qgis_min": "3.44",
-    "qgis_max": "4.99",
-    "qgis4": true,
-    "experimental": false,
-    "homepage": "https://github.com/danzig666/QWebMap",
-    "icon": "https://raw.githubusercontent.com/danzig666/QWebMap/main/icon.png",
-    "stars": 4,
-    "pushed": "2026-11-24",
-    "pushed_at": "2026-11-24T11:11:46Z",
-    "fork": {
-      "parent": "GallPeters/QGIS2VectorTiles",
-      "parent_url": "https://github.com/GallPeters/QGIS2VectorTiles",
-      "ahead": 786
-    },
-    "release": {
-      "tag": "v4.61.3",
-      "url": "https://github.com/danzig666/QWebMap/releases/download/v4.61.3/QWebMap-4.61.3.zip",
       "is_zip": true
     }
   },
