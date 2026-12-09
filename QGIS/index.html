@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QGIS Plugins</title>
-<meta name="description" content="QGIS plugins by danzig666: 26 plugins and 6 forks.">
+<meta name="description" content="QGIS plugins by danzig666: 27 plugins and 6 forks.">
 <style>
 :root {
   --bg:#f6f7f9; --surface:#fff; --text:#1b2530; --muted:#5d6b78; --line:#dde2e8;
@@ -62,7 +62,7 @@ details p { margin:8px 0 0; white-space:pre-line; }
 <body>
 <div class="wrap">
   <h1>QGIS Plugins</h1>
-  <p class="lead">26 plugins and 6 forks by <a href="https://github.com/danzig666">danzig666</a>. Install a downloaded zip in QGIS with <em>Plugins › Manage and Install Plugins › Install from ZIP</em>.</p>
+  <p class="lead">27 plugins and 6 forks by <a href="https://github.com/danzig666">danzig666</a>. Install a downloaded zip in QGIS with <em>Plugins › Manage and Install Plugins › Install from ZIP</em>.</p>
   <div class="bar" role="search">
     <input id="q" type="search" placeholder="Search plugins…" aria-label="Search plugins">
     <button class="chip" data-f="all" aria-pressed="true">All</button>
@@ -71,6 +71,24 @@ details p { margin:8px 0 0; white-space:pre-line; }
     <button class="chip" data-f="q4" aria-pressed="false">QGIS 4 ready</button>
   </div>
   <div class="grid" id="grid">
+<article class="card" data-search="layer backup &amp; restore qgis-layer-backup-restore back up a file based layer to a timestamped zip, restore any backup from the layer&#x27;s right-click menu (re-pointing every layer that uses the same data), and revert to the original data in one click. right-click a file based layer (shapefile, geopackage, geotiff, csv, ...) in the layers panel:
+- &quot;backup layer data (zip)&quot; zips all files belonging to the data file next to it, named &lt;name&gt;_yyyymmddthhmmss.zip.
+- &quot;restore backup&quot; lists the backups (newest first). choosing one extracts it to &lt;folder&gt;/restored/&lt;name&gt;_&lt;timestamp&gt;/ and switches the layer (and, if you choose, every other layer in the project using the same data file) to it, keeping style, labels and position in the layer tree. the original files are never overwritten.
+- &quot;revert to original data&quot; switches the layers back to the original data source.
+the toolbar button backs up the active layer. works in qgis 3.32+ and qgis 4 (qt6).
+this is a full rewrite inspired by the &quot;backup layer&quot; plugin by josef källgården. backup restore zip layer data source shapefile geopackage versioning" data-fork="0" data-q4="1">
+  <header><img class="icon" src="https://raw.githubusercontent.com/danzig666/qgis-layer-backup-restore/main/layer_backup_restore/icon.png" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'icon ph'}))"><div><h2><a href="https://github.com/danzig666/qgis-layer-backup-restore">Layer Backup &amp; Restore</a> <span class="ver">v1.0.1</span></h2>
+  <div class="badges"><span class="badge">QGIS 3.32–4.99</span><span class="badge ok">QGIS 4 / Qt6</span></div></div></header>
+  <p class="desc">Back up a file based layer to a timestamped zip, restore any backup from the layer&#x27;s right-click menu (re-pointing every layer that uses the same data), and revert to the original data in one click.</p>
+  <details><summary>More</summary><p>Right-click a file based layer (Shapefile, GeoPackage, GeoTIFF, CSV, ...) in the Layers panel:
+- &quot;Backup Layer Data (zip)&quot; zips all files belonging to the data file next to it, named &lt;name&gt;_YYYYMMDDTHHMMSS.zip.
+- &quot;Restore Backup&quot; lists the backups (newest first). Choosing one extracts it to &lt;folder&gt;/restored/&lt;name&gt;_&lt;timestamp&gt;/ and switches the layer (and, if you choose, every other layer in the project using the same data file) to it, keeping style, labels and position in the layer tree. The original files are never overwritten.
+- &quot;Revert to Original Data&quot; switches the layers back to the original data source.
+The toolbar button backs up the active layer. Works in QGIS 3.32+ and QGIS 4 (Qt6).
+This is a full rewrite inspired by the &quot;Backup layer&quot; plugin by Josef Källgården.</p></details>
+  <div class="tags"><span class="tag">backup</span><span class="tag">restore</span><span class="tag">zip</span><span class="tag">layer</span><span class="tag">data source</span><span class="tag">shapefile</span><span class="tag">geopackage</span><span class="tag">versioning</span></div>
+  <footer><div class="links"><a class="primary" href="https://github.com/danzig666/qgis-layer-backup-restore/releases/download/v1.0.1/layer_backup_restore-1.0.1.zip">Download zip <span class="muted">v1.0.1</span></a><a href="https://github.com/danzig666/qgis-layer-backup-restore">Source</a><a href="https://github.com/danzig666/qgis-layer-backup-restore/issues">Issues</a></div><span class="muted small">Updated 2026-12-09</span></footer>
+</article>
 <article class="card" data-search="network layer recovery qgis-network-layer-recovery reopens file-based layers on network drives after windows sleep/hibernate, so rasters render and vectors become editable again without restarting qgis. when a project is opened from an smb share / mapped network drive and the pc sleeps, the gdal/ogr handles held by qgis go stale. even after windows reconnects the share, some rasters fail to render and some vector layers cannot be edited.
 this plugin detects system resume (windows power notifications plus a wall-clock gap fallback), waits until the network shares are reachable again (probing in a background thread so qgis never freezes) and then reopens the data provider of every affected layer. layers in edit mode are never touched automatically.
 a manual &quot;recover network layers&quot; command and a &quot;recover selected layers&quot; command are also provided. network smb unc sleep resume reload reopen raster" data-fork="0" data-q4="1">

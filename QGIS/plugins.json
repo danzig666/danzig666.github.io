@@ -1,5 +1,38 @@
 [
   {
+    "repo": "qgis-layer-backup-restore",
+    "repo_url": "https://github.com/danzig666/qgis-layer-backup-restore",
+    "name": "Layer Backup & Restore",
+    "version": "1.0.1",
+    "description": "Back up a file based layer to a timestamped zip, restore any backup from the layer's right-click menu (re-pointing every layer that uses the same data), and revert to the original data in one click.",
+    "about": "Right-click a file based layer (Shapefile, GeoPackage, GeoTIFF, CSV, ...) in the Layers panel:\n- \"Backup Layer Data (zip)\" zips all files belonging to the data file next to it, named <name>_YYYYMMDDTHHMMSS.zip.\n- \"Restore Backup\" lists the backups (newest first). Choosing one extracts it to <folder>/restored/<name>_<timestamp>/ and switches the layer (and, if you choose, every other layer in the project using the same data file) to it, keeping style, labels and position in the layer tree. The original files are never overwritten.\n- \"Revert to Original Data\" switches the layers back to the original data source.\nThe toolbar button backs up the active layer. Works in QGIS 3.32+ and QGIS 4 (Qt6).\nThis is a full rewrite inspired by the \"Backup layer\" plugin by Josef Källgården.",
+    "tags": [
+      "backup",
+      "restore",
+      "zip",
+      "layer",
+      "data source",
+      "shapefile",
+      "geopackage",
+      "versioning"
+    ],
+    "qgis_min": "3.32",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/qgis-layer-backup-restore",
+    "icon": "https://raw.githubusercontent.com/danzig666/qgis-layer-backup-restore/main/layer_backup_restore/icon.png",
+    "stars": 0,
+    "pushed": "2026-12-09",
+    "pushed_at": "2026-12-09T11:30:41Z",
+    "fork": null,
+    "release": {
+      "tag": "v1.0.1",
+      "url": "https://github.com/danzig666/qgis-layer-backup-restore/releases/download/v1.0.1/layer_backup_restore-1.0.1.zip",
+      "is_zip": true
+    }
+  },
+  {
     "repo": "qgis-network-layer-recovery",
     "repo_url": "https://github.com/danzig666/qgis-network-layer-recovery",
     "name": "Network Layer Recovery",
