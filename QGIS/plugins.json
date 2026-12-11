@@ -1,5 +1,67 @@
 [
   {
+    "repo": "qgis-streetview-lookaround",
+    "repo_url": "https://github.com/danzig666/qgis-streetview-lookaround",
+    "name": "Street View & Look Around",
+    "version": "1.2.0",
+    "description": "Two toolbar buttons: Google Street View and Apple Look Around. Each shows its coverage while active; click on the map to open the panorama, drag to set the viewing direction.",
+    "about": "Based on the StreetView plugin by Saccon Fabio (drag to set the viewing direction). Adds Apple Look Around through the open-source lookmap viewer by sk-zk. While a button is active its coverage layer is shown (Google blue lines; Apple overview raster and worldwide vector tiles); choosing another map tool removes it. Panoramas open in a tab-less Edge/Chrome app window or the default browser. Google and Apple offer no official free API for this: the coverage tiles and viewers are unofficial and may change.",
+    "tags": [
+      "street view",
+      "streetview",
+      "look around",
+      "apple",
+      "google",
+      "panorama",
+      "coverage"
+    ],
+    "qgis_min": "3.28",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/qgis-streetview-lookaround",
+    "icon": "https://raw.githubusercontent.com/danzig666/qgis-streetview-lookaround/main/streetview_lookaround/icons/tool.svg",
+    "stars": 0,
+    "pushed": "2026-12-11",
+    "pushed_at": "2026-12-11T12:44:06Z",
+    "fork": null,
+    "release": {
+      "tag": "v1.2.0",
+      "url": "https://github.com/danzig666/qgis-streetview-lookaround/releases/download/v1.2.0/streetview_lookaround.zip",
+      "is_zip": true
+    }
+  },
+  {
+    "repo": "qgis-cut-selected-polygons",
+    "repo_url": "https://github.com/danzig666/qgis-cut-selected-polygons",
+    "name": "Cut Selected Polygons",
+    "version": "1.1.0",
+    "description": "Cut the selected polygons of the active layer with a line or polygon layer.",
+    "about": "Cuts the selected features (or, without a selection, every feature touched by the cutter) of the active polygon layer with a line or polygon layer. Only features that are actually cut are replaced; the pieces inherit all attributes. Line cutters are fixed, snapped, dissolved and extended first; closed lines also cut out inner rings. The edit is a single undoable step; a preview mode writes the result to a temporary layer instead. Works on QGIS 3 (Qt5) and QGIS 4 (Qt6); the interface is English or Hungarian, following the QGIS language.",
+    "tags": [
+      "cut",
+      "split",
+      "polygon",
+      "vágás",
+      "poligon"
+    ],
+    "qgis_min": "3.26",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/qgis-cut-selected-polygons",
+    "icon": "https://raw.githubusercontent.com/danzig666/qgis-cut-selected-polygons/main/cut_selected_polygons_hu/icons/scissors.svg",
+    "stars": 0,
+    "pushed": "2026-12-11",
+    "pushed_at": "2026-12-11T12:38:27Z",
+    "fork": null,
+    "release": {
+      "tag": "v1.1.0",
+      "url": "https://github.com/danzig666/qgis-cut-selected-polygons/releases/download/v1.1.0/cut_selected_polygons_hu.zip",
+      "is_zip": true
+    }
+  },
+  {
     "repo": "qgis-layer-backup-restore",
     "repo_url": "https://github.com/danzig666/qgis-layer-backup-restore",
     "name": "Layer Backup & Restore",
