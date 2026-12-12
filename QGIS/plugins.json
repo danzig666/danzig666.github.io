@@ -1,5 +1,100 @@
 [
   {
+    "repo": "QWebMap",
+    "repo_url": "https://github.com/danzig666/QWebMap",
+    "name": "QWebMap",
+    "version": "4.63.1",
+    "description": "Publish a QGIS project as a fast web map that keeps its QGIS look: most QGIS symbology (patterns, SVG icons, marker lines, dashes, labels) is converted accurately to vector tiles, with a full web viewer and one-click publishing to Cloudflare R2 or other S3-compatible storage.",
+    "about": "QWebMap turns a QGIS project into a public web map that looks like it does in QGIS. Its core is an accurate converter of QGIS symbology to vector tiles and a MapLibre style: categorized, graduated and rule-based renderers, hatches, point/SVG pattern fills, gradient and shapeburst fills, marker lines at the QGIS positions, dashes, arrows, SVG and font markers, and labels in your own fonts; most of what the browser cannot draw natively is rendered by QGIS into sprites or pre-computed geometry, the rest is approximated or left out, and every export writes a fidelity report. Its Publish Web Map window builds vector tiles in one PMTiles archive (QGIS-accurate styling: marker-line positions, patterns, dashes, labels, with a fidelity report), raster layers as image tiles, an optional OpenStreetMap vector basemap or web (XYZ) basemaps, map themes as views and a full modern viewer (layers, legend, popups, search, filters, permalinks, measuring with snapping, printing). It publishes with verification to Cloudflare R2 or other S3-compatible storage at a stable address, and keeps all settings in the project. No map server needed. QWebMap is developed by Ábel Kőszeghy. It started as a fork of QGIS2VectorTiles by Jossef Kanter (https://github.com/GallPeters/QGIS2VectorTiles), whose converter is still its foundation; its Processing tool still exports a static vector tile package.",
+    "tags": [
+      "vector tile",
+      "vectortile",
+      "vector tiles",
+      "vectortiles",
+      "cartography",
+      "style",
+      "styles",
+      "tile"
+    ],
+    "qgis_min": "3.44",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/QWebMap",
+    "icon": "https://raw.githubusercontent.com/danzig666/QWebMap/main/icon.png",
+    "stars": 4,
+    "pushed": "2026-12-12",
+    "pushed_at": "2026-12-12T18:51:14Z",
+    "fork": null,
+    "release": {
+      "tag": "v4.63.1",
+      "url": "https://github.com/danzig666/QWebMap/releases/download/v4.63.1/QWebMap-4.63.1.zip",
+      "is_zip": true
+    }
+  },
+  {
+    "repo": "qconsolidate3",
+    "repo_url": "https://github.com/danzig666/qconsolidate3",
+    "name": "QConsolidate3",
+    "version": "1.4.0",
+    "description": "Package QGIS projects with local data, tiles, meshes, point clouds, scenes and attachments.",
+    "about": "Build a new project copy without editing the sources. Review the layer plan, keep online layers linked by choice, preserve local formats and saved memory layers, convert vectors to GeoPackage or Shapefile and package raster data with a manifest. Retains layer IDs, groups and project attachments.",
+    "tags": [
+      "processing",
+      "project",
+      "package",
+      "portable",
+      "geopackage",
+      "shapefile",
+      "raster",
+      "zip"
+    ],
+    "qgis_min": "3.40",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/qconsolidate3",
+    "icon": "https://raw.githubusercontent.com/danzig666/qconsolidate3/master/icons/qconsolidate.png",
+    "stars": 13,
+    "pushed": "2026-12-12",
+    "pushed_at": "2026-12-12T01:20:03Z",
+    "fork": null,
+    "release": {
+      "tag": "v1.4.0",
+      "url": "https://github.com/danzig666/qconsolidate3/releases/download/v1.4.0/qconsolidate3-1.4.0.zip",
+      "is_zip": true
+    }
+  },
+  {
+    "repo": "Equalyzer",
+    "repo_url": "https://github.com/danzig666/Equalyzer",
+    "name": "Equalyzer - Split Polygons into Equal Areas or Parts",
+    "version": "1.6.5",
+    "description": "Branch-aware planar polygon splitting with strictly parallel straight cuts and clickable preview highlighting",
+    "about": "Equalyzer - Split Polygons into Equal Areas or Parts. Select a polygon on the current layer, choose either of the two options (equal area/equal parts) and after processing it creates a memory layer with the expected division.",
+    "tags": [
+      "python",
+      "split",
+      "polygon",
+      "divide"
+    ],
+    "qgis_min": "3.16",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/Equalyzer",
+    "icon": "https://raw.githubusercontent.com/danzig666/Equalyzer/main/icon_area.png",
+    "stars": 0,
+    "pushed": "2026-12-12",
+    "pushed_at": "2026-12-12T01:11:51Z",
+    "fork": null,
+    "release": {
+      "tag": "v1.6.5",
+      "url": "https://github.com/danzig666/Equalyzer/releases/download/v1.6.5/Equalyzer_1.6.5.zip",
+      "is_zip": true
+    }
+  },
+  {
     "repo": "qgis-streetview-lookaround",
     "repo_url": "https://github.com/danzig666/qgis-streetview-lookaround",
     "name": "Street View & Look Around",
@@ -183,39 +278,6 @@
     "release": {
       "tag": "v2.11",
       "url": "https://github.com/danzig666/qgis-autosaver/releases/download/v2.11/autoSaver-2.11.zip",
-      "is_zip": true
-    }
-  },
-  {
-    "repo": "QWebMap",
-    "repo_url": "https://github.com/danzig666/QWebMap",
-    "name": "QWebMap",
-    "version": "4.62.0",
-    "description": "Publish a QGIS project as a fast web map that keeps its QGIS look: most QGIS symbology (patterns, SVG icons, marker lines, dashes, labels) is converted accurately to vector tiles, with a full web viewer and one-click publishing to Cloudflare R2 or other S3-compatible storage.",
-    "about": "QWebMap turns a QGIS project into a public web map that looks like it does in QGIS. Its core is an accurate converter of QGIS symbology to vector tiles and a MapLibre style: categorized, graduated and rule-based renderers, hatches, point/SVG pattern fills, gradient and shapeburst fills, marker lines at the QGIS positions, dashes, arrows, SVG and font markers, and labels in your own fonts; most of what the browser cannot draw natively is rendered by QGIS into sprites or pre-computed geometry, the rest is approximated or left out, and every export writes a fidelity report. Its Publish Web Map window builds vector tiles in one PMTiles archive (QGIS-accurate styling: marker-line positions, patterns, dashes, labels, with a fidelity report), raster layers as image tiles, an optional OpenStreetMap vector basemap or web (XYZ) basemaps, map themes as views and a full modern viewer (layers, legend, popups, search, filters, permalinks, measuring with snapping, printing). It publishes with verification to Cloudflare R2 or other S3-compatible storage at a stable address, and keeps all settings in the project. No map server needed. QWebMap is developed by Ábel Kőszeghy. It started as a fork of QGIS2VectorTiles by Jossef Kanter (https://github.com/GallPeters/QGIS2VectorTiles), whose converter is still its foundation; its Processing tool still exports a static vector tile package.",
-    "tags": [
-      "vector tile",
-      "vectortile",
-      "vector tiles",
-      "vectortiles",
-      "cartography",
-      "style",
-      "styles",
-      "tile"
-    ],
-    "qgis_min": "3.44",
-    "qgis_max": "4.99",
-    "qgis4": true,
-    "experimental": false,
-    "homepage": "https://github.com/danzig666/QWebMap",
-    "icon": "https://raw.githubusercontent.com/danzig666/QWebMap/main/icon.png",
-    "stars": 4,
-    "pushed": "2026-12-01",
-    "pushed_at": "2026-12-01T23:58:35Z",
-    "fork": null,
-    "release": {
-      "tag": "v4.62.0",
-      "url": "https://github.com/danzig666/QWebMap/releases/download/v4.62.0/QWebMap-4.62.0.zip",
       "is_zip": true
     }
   },
@@ -882,35 +944,6 @@
     }
   },
   {
-    "repo": "Equalyzer",
-    "repo_url": "https://github.com/danzig666/Equalyzer",
-    "name": "Equalyzer - Split Polygons into Equal Areas or Parts",
-    "version": "1.6.0",
-    "description": "Branch-aware planar polygon splitting with strictly parallel straight cuts and clickable preview highlighting",
-    "about": "Equalyzer - Split Polygons into Equal Areas or Parts. Select a polygon on the current layer, choose either of the two options (equal area/equal parts) and after processing it creates a memory layer with the expected division.",
-    "tags": [
-      "python",
-      "split",
-      "polygon",
-      "divide"
-    ],
-    "qgis_min": "3.16",
-    "qgis_max": "4.99",
-    "qgis4": true,
-    "experimental": true,
-    "homepage": "https://github.com/danzig666/Equalyzer",
-    "icon": "https://raw.githubusercontent.com/danzig666/Equalyzer/main/icon_area.png",
-    "stars": 0,
-    "pushed": "2026-09-18",
-    "pushed_at": "2026-09-18T08:44:40Z",
-    "fork": null,
-    "release": {
-      "tag": "v1.6.0",
-      "url": "https://github.com/danzig666/Equalyzer/releases/download/v1.6.0/Equalyzer_1.6.0.zip",
-      "is_zip": true
-    }
-  },
-  {
     "repo": "qgis_hun_cadastral",
     "repo_url": "https://github.com/danzig666/qgis_hun_cadastral",
     "name": "Hungarian Cadastral CRS Detector",
@@ -942,28 +975,6 @@
       "url": "https://github.com/danzig666/qgis_hun_cadastral/releases/download/v1.1.2/hungarian_cadastral_crs_detector_1.1.2.zip",
       "is_zip": true
     }
-  },
-  {
-    "repo": "qconsolidate3",
-    "repo_url": "https://github.com/danzig666/qconsolidate3",
-    "name": "QConsolidate3",
-    "version": "0.2.1",
-    "description": "QConsolidate3",
-    "about": "QConsolidate3 is a modified version of QConsolidate (https://github.com/alexbruy/qconsolidate) and OQ-Consolidate (https://github.com/gem/oq-consolidate), that copies raster layers and converts vector layers to GeoPackage or ESRI ShapeFile, creates a project if it does not exist yet, allows to give a customized (validated) name to the consolidated project, allows to store all the project files in a zip file",
-    "tags": [
-      "openquake"
-    ],
-    "qgis_min": "3.0",
-    "qgis_max": "",
-    "qgis4": false,
-    "experimental": true,
-    "homepage": "https://github.com/danzig666/qconsolidate3/",
-    "icon": "https://raw.githubusercontent.com/danzig666/qconsolidate3/master/icons/qconsolidate.png",
-    "stars": 13,
-    "pushed": "2025-01-22",
-    "pushed_at": "2025-01-22T08:09:07Z",
-    "fork": null,
-    "release": null
   },
   {
     "repo": "selection-sets",
