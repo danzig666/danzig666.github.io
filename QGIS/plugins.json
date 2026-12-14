@@ -3,7 +3,7 @@
     "repo": "QWebMap",
     "repo_url": "https://github.com/danzig666/QWebMap",
     "name": "QWebMap",
-    "version": "4.64.0",
+    "version": "4.64.3",
     "description": "Publish a QGIS project as a fast web map that keeps its QGIS look: most QGIS symbology (patterns, SVG icons, marker lines, dashes, labels) is converted accurately to vector tiles, with a full web viewer and one-click publishing to Cloudflare R2 or other S3-compatible storage.",
     "about": "QWebMap turns a QGIS project into a public web map that looks like it does in QGIS. Its core is an accurate converter of QGIS symbology to vector tiles and a MapLibre style: categorized, graduated and rule-based renderers, hatches, point/SVG pattern fills, gradient and shapeburst fills, marker lines at the QGIS positions, dashes, arrows, SVG and font markers, and labels in your own fonts; most of what the browser cannot draw natively is rendered by QGIS into sprites or pre-computed geometry, the rest is approximated or left out, and every export writes a fidelity report. Its Publish Web Map window builds vector tiles in one PMTiles archive (QGIS-accurate styling: marker-line positions, patterns, dashes, labels, with a fidelity report), raster layers as image tiles, an optional OpenStreetMap vector basemap or web (XYZ) basemaps, map themes as views and a full modern viewer (layers, legend, popups, search, filters, permalinks, measuring with snapping, printing). It publishes with verification to Cloudflare R2 or other S3-compatible storage at a stable address, and keeps all settings in the project. No map server needed. QWebMap is developed by Ábel Kőszeghy. It started as a fork of QGIS2VectorTiles by Jossef Kanter (https://github.com/GallPeters/QGIS2VectorTiles), whose converter is still its foundation; its Processing tool still exports a static vector tile package.",
     "tags": [
@@ -23,12 +23,45 @@
     "homepage": "https://github.com/danzig666/QWebMap",
     "icon": "https://raw.githubusercontent.com/danzig666/QWebMap/main/icon.png",
     "stars": 4,
-    "pushed": "2026-12-13",
-    "pushed_at": "2026-12-13T18:37:21Z",
+    "pushed": "2026-12-14",
+    "pushed_at": "2026-12-14T08:39:37Z",
     "fork": null,
     "release": {
-      "tag": "v4.64.0",
-      "url": "https://github.com/danzig666/QWebMap/releases/download/v4.64.0/QWebMap-4.64.0.zip",
+      "tag": "v4.64.3",
+      "url": "https://github.com/danzig666/QWebMap/releases/download/v4.64.3/QWebMap-4.64.3.zip",
+      "is_zip": true
+    }
+  },
+  {
+    "repo": "qgis-layer-backup-restore",
+    "repo_url": "https://github.com/danzig666/qgis-layer-backup-restore",
+    "name": "Layer Backup & Restore",
+    "version": "1.1.0",
+    "description": "Back up a file based layer to a timestamped zip, restore any backup from the layer's right-click menu (re-pointing every layer that uses the same data), and revert to the original data in one click.",
+    "about": "Right-click a file based layer (Shapefile, GeoPackage, GeoTIFF, CSV, ...) in the Layers panel:\n- \"Backup Layer Data (zip)\" zips the data file and its own sidecar files (chosen by format) next to it, named <file name>_YYYYMMDDTHHMMSS.zip, e.g. roads.shp_20261214T120000.zip. Other files that only share the name are offered in a tick list. GeoPackage/SQLite files are zipped from a consistent snapshot.\n- \"Restore Backup\" lists the backups (newest first). Choosing one extracts it to <folder>/restored/<name>_<timestamp>/ and switches the layer (and, if you choose, every other layer in the project using the same data file) to it, keeping style, labels and position in the layer tree. The original files are never overwritten. A layer is only switched if its new source opens; otherwise it is left exactly as it was.\n- \"Revert to Original Data\" switches the layers back to the original data source.\nThe toolbar button backs up the active layer. Works in QGIS 3.32+ and QGIS 4 (Qt6).\nThis is a full rewrite inspired by the \"Backup layer\" plugin by Josef Källgården.",
+    "tags": [
+      "backup",
+      "restore",
+      "zip",
+      "layer",
+      "data source",
+      "shapefile",
+      "geopackage",
+      "versioning"
+    ],
+    "qgis_min": "3.32",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/qgis-layer-backup-restore",
+    "icon": "https://raw.githubusercontent.com/danzig666/qgis-layer-backup-restore/main/layer_backup_restore/icon.png",
+    "stars": 0,
+    "pushed": "2026-12-14",
+    "pushed_at": "2026-12-14T08:09:00Z",
+    "fork": null,
+    "release": {
+      "tag": "v1.1.0",
+      "url": "https://github.com/danzig666/qgis-layer-backup-restore/releases/download/v1.1.0/layer_backup_restore-1.1.0.zip",
       "is_zip": true
     }
   },
@@ -153,39 +186,6 @@
     "release": {
       "tag": "v1.1.0",
       "url": "https://github.com/danzig666/qgis-cut-selected-polygons/releases/download/v1.1.0/cut_selected_polygons_hu.zip",
-      "is_zip": true
-    }
-  },
-  {
-    "repo": "qgis-layer-backup-restore",
-    "repo_url": "https://github.com/danzig666/qgis-layer-backup-restore",
-    "name": "Layer Backup & Restore",
-    "version": "1.0.1",
-    "description": "Back up a file based layer to a timestamped zip, restore any backup from the layer's right-click menu (re-pointing every layer that uses the same data), and revert to the original data in one click.",
-    "about": "Right-click a file based layer (Shapefile, GeoPackage, GeoTIFF, CSV, ...) in the Layers panel:\n- \"Backup Layer Data (zip)\" zips all files belonging to the data file next to it, named <name>_YYYYMMDDTHHMMSS.zip.\n- \"Restore Backup\" lists the backups (newest first). Choosing one extracts it to <folder>/restored/<name>_<timestamp>/ and switches the layer (and, if you choose, every other layer in the project using the same data file) to it, keeping style, labels and position in the layer tree. The original files are never overwritten.\n- \"Revert to Original Data\" switches the layers back to the original data source.\nThe toolbar button backs up the active layer. Works in QGIS 3.32+ and QGIS 4 (Qt6).\nThis is a full rewrite inspired by the \"Backup layer\" plugin by Josef Källgården.",
-    "tags": [
-      "backup",
-      "restore",
-      "zip",
-      "layer",
-      "data source",
-      "shapefile",
-      "geopackage",
-      "versioning"
-    ],
-    "qgis_min": "3.32",
-    "qgis_max": "4.99",
-    "qgis4": true,
-    "experimental": false,
-    "homepage": "https://github.com/danzig666/qgis-layer-backup-restore",
-    "icon": "https://raw.githubusercontent.com/danzig666/qgis-layer-backup-restore/main/layer_backup_restore/icon.png",
-    "stars": 0,
-    "pushed": "2026-12-09",
-    "pushed_at": "2026-12-09T11:30:41Z",
-    "fork": null,
-    "release": {
-      "tag": "v1.0.1",
-      "url": "https://github.com/danzig666/qgis-layer-backup-restore/releases/download/v1.0.1/layer_backup_restore-1.0.1.zip",
       "is_zip": true
     }
   },
