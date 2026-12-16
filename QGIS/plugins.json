@@ -1,5 +1,88 @@
 [
   {
+    "repo": "qgis-mask",
+    "repo_url": "https://github.com/danzig666/qgis-mask",
+    "name": "Mask Manager",
+    "version": "2.3.0",
+    "description": "Help to create mask, filter labels in it",
+    "about": "This plugin allows user to quickly transform a polygon selection into a map masking layer or a region of interest, following symbology choice. The plugin allows also to spatially filter labeling of other layer, so that labels will only appear in the Region of Interest.",
+    "tags": [
+      "mask",
+      "ROI",
+      "filter labels",
+      "étiquettes",
+      "masque",
+      "zone d'intérêt"
+    ],
+    "qgis_min": "3.40",
+    "qgis_max": "4.98",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/qgis-mask",
+    "icon": "https://raw.githubusercontent.com/danzig666/qgis-mask/master/mask_manager/resources/mask_icon.png",
+    "stars": 0,
+    "pushed": "2026-12-16",
+    "pushed_at": "2026-12-16T13:50:04Z",
+    "fork": {
+      "parent": "aeag/mask",
+      "parent_url": "https://github.com/aeag/mask",
+      "ahead": 7
+    },
+    "release": {
+      "tag": "2.3.0",
+      "url": "https://github.com/danzig666/qgis-mask/releases/download/2.3.0/mask-manager-2.3.0.zip",
+      "is_zip": true
+    }
+  },
+  {
+    "repo": "qgis-resize-symbology",
+    "repo_url": "https://github.com/danzig666/qgis-resize-symbology",
+    "name": "ResizeSymbology",
+    "version": "2.3.0",
+    "description": "Resize vector symbols, labels and placement distances together with a live map canvas preview.",
+    "about": "Pan and zoom while previewing changes to nested symbols, effects, label styles, offsets and callouts. Pinned coordinates stay fixed.",
+    "tags": [],
+    "qgis_min": "3.14",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/qgis-resize-symbology",
+    "icon": "https://raw.githubusercontent.com/danzig666/qgis-resize-symbology/main/icon.svg",
+    "stars": 0,
+    "pushed": "2026-12-16",
+    "pushed_at": "2026-12-16T10:39:07Z",
+    "fork": null,
+    "release": {
+      "tag": "v2.3.0",
+      "url": "https://github.com/danzig666/qgis-resize-symbology/releases/download/v2.3.0/ResizeSymbology-2.3.0.zip",
+      "is_zip": true
+    }
+  },
+  {
+    "repo": "qgis-toolbar-lens",
+    "repo_url": "https://github.com/danzig666/qgis-toolbar-lens",
+    "name": "Toolbar Lens",
+    "version": "1.0.0",
+    "description": "Highlight toolbars from the toolbar menu or identify them by hovering over icons.",
+    "about": "Hover a toolbar visibility action to outline its toolbar. Open Plugins > Toolbar Lens > Identify toolbars for two-way identification.",
+    "tags": [],
+    "qgis_min": "3.40",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/qgis-toolbar-lens",
+    "icon": "https://raw.githubusercontent.com/danzig666/qgis-toolbar-lens/main/icon.png",
+    "stars": 0,
+    "pushed": "2026-12-16",
+    "pushed_at": "2026-12-16T09:11:38Z",
+    "fork": null,
+    "release": {
+      "tag": "v1.0.0",
+      "url": "https://github.com/danzig666/qgis-toolbar-lens/releases/download/v1.0.0/toolbar_lens.zip",
+      "is_zip": true
+    }
+  },
+  {
     "repo": "QWebMap",
     "repo_url": "https://github.com/danzig666/QWebMap",
     "name": "QWebMap",
