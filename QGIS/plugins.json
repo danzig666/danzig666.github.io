@@ -1,5 +1,29 @@
 [
   {
+    "repo": "qgis-toolbar-lens",
+    "repo_url": "https://github.com/danzig666/qgis-toolbar-lens",
+    "name": "Toolbar Lens",
+    "version": "2.0.0",
+    "description": "Identify toolbars and hide, restore or move buttons directly on QGIS toolbars.",
+    "about": "Right-click a toolbar to edit buttons in place or manage them in a searchable list. Save and share layouts. Hover a toolbar name to outline it or open Plugins > Toolbar Lens > Identify toolbars for two-way identification.",
+    "tags": [],
+    "qgis_min": "3.40",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/qgis-toolbar-lens",
+    "icon": "https://raw.githubusercontent.com/danzig666/qgis-toolbar-lens/main/icon.png",
+    "stars": 0,
+    "pushed": "2026-12-16",
+    "pushed_at": "2026-12-16T21:25:43Z",
+    "fork": null,
+    "release": {
+      "tag": "v2.0.0",
+      "url": "https://github.com/danzig666/qgis-toolbar-lens/releases/download/v2.0.0/toolbar_lens.zip",
+      "is_zip": true
+    }
+  },
+  {
     "repo": "qgis-mask",
     "repo_url": "https://github.com/danzig666/qgis-mask",
     "name": "Mask Manager",
@@ -55,30 +79,6 @@
     "release": {
       "tag": "v2.3.0",
       "url": "https://github.com/danzig666/qgis-resize-symbology/releases/download/v2.3.0/ResizeSymbology-2.3.0.zip",
-      "is_zip": true
-    }
-  },
-  {
-    "repo": "qgis-toolbar-lens",
-    "repo_url": "https://github.com/danzig666/qgis-toolbar-lens",
-    "name": "Toolbar Lens",
-    "version": "1.0.0",
-    "description": "Highlight toolbars from the toolbar menu or identify them by hovering over icons.",
-    "about": "Hover a toolbar visibility action to outline its toolbar. Open Plugins > Toolbar Lens > Identify toolbars for two-way identification.",
-    "tags": [],
-    "qgis_min": "3.40",
-    "qgis_max": "4.99",
-    "qgis4": true,
-    "experimental": false,
-    "homepage": "https://github.com/danzig666/qgis-toolbar-lens",
-    "icon": "https://raw.githubusercontent.com/danzig666/qgis-toolbar-lens/main/icon.png",
-    "stars": 0,
-    "pushed": "2026-12-16",
-    "pushed_at": "2026-12-16T09:11:38Z",
-    "fork": null,
-    "release": {
-      "tag": "v1.0.0",
-      "url": "https://github.com/danzig666/qgis-toolbar-lens/releases/download/v1.0.0/toolbar_lens.zip",
       "is_zip": true
     }
   },
