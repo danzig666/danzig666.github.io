@@ -24,11 +24,11 @@
     "icon": "https://raw.githubusercontent.com/danzig666/QWebMap/main/icon.png",
     "stars": 5,
     "pushed": "2026-12-20",
-    "pushed_at": "2026-12-20T09:49:13Z",
+    "pushed_at": "2026-12-20T11:04:21Z",
     "fork": null,
     "release": {
-      "tag": "v4.65.1",
-      "url": "https://github.com/danzig666/QWebMap/releases/download/v4.65.1/QWebMap-4.65.1.zip",
+      "tag": "v4.65.2",
+      "url": "https://github.com/danzig666/QWebMap/releases/download/v4.65.2/QWebMap-4.65.2.zip",
       "is_zip": true
     }
   },
