@@ -1,5 +1,58 @@
 [
   {
+    "repo": "UpdateFieldsFromExpression",
+    "repo_url": "https://github.com/danzig666/UpdateFieldsFromExpression",
+    "name": "Update Fields From Expression",
+    "version": "1.1.0",
+    "description": "Update selected features by parsing simple assignments (field1 = field2 or field1 = \"literal\"), with a recent-expressions list.",
+    "about": "Update selected features from a compact expression. Unquoted RHS that matches a field name copies from that field (case-insensitive). Quoted strings are used as literals. Remembers recent expressions.",
+    "tags": [],
+    "qgis_min": "3.22",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "",
+    "icon": "https://raw.githubusercontent.com/danzig666/UpdateFieldsFromExpression/main/icon.png",
+    "stars": 0,
+    "pushed": "2026-12-23",
+    "pushed_at": "2026-12-23T11:34:14Z",
+    "fork": null,
+    "release": {
+      "tag": "v1.1.0",
+      "url": "https://github.com/danzig666/UpdateFieldsFromExpression/releases/download/v1.1.0/UpdateFieldsFromExpression-1.1.0.zip",
+      "is_zip": true
+    }
+  },
+  {
+    "repo": "Equalyzer",
+    "repo_url": "https://github.com/danzig666/Equalyzer",
+    "name": "Equalyzer - Split Polygons into Equal Areas or Parts",
+    "version": "1.6.6",
+    "description": "Branch-aware planar polygon splitting with strictly parallel straight cuts and clickable preview highlighting",
+    "about": "Equalyzer - Split Polygons into Equal Areas or Parts. Select a polygon on the current layer, choose either of the two options (equal area/equal parts) and after processing it creates a memory layer with the expected division.",
+    "tags": [
+      "python",
+      "split",
+      "polygon",
+      "divide"
+    ],
+    "qgis_min": "3.16",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/Equalyzer",
+    "icon": "https://raw.githubusercontent.com/danzig666/Equalyzer/main/icon_area.png",
+    "stars": 0,
+    "pushed": "2026-12-22",
+    "pushed_at": "2026-12-22T22:45:28Z",
+    "fork": null,
+    "release": {
+      "tag": "v1.6.5",
+      "url": "https://github.com/danzig666/Equalyzer/releases/download/v1.6.5/Equalyzer_1.6.5.zip",
+      "is_zip": true
+    }
+  },
+  {
     "repo": "QWebMap",
     "repo_url": "https://github.com/danzig666/QWebMap",
     "name": "QWebMap",
@@ -178,35 +231,6 @@
     "release": {
       "tag": "v1.4.0",
       "url": "https://github.com/danzig666/qconsolidate3/releases/download/v1.4.0/qconsolidate3-1.4.0.zip",
-      "is_zip": true
-    }
-  },
-  {
-    "repo": "Equalyzer",
-    "repo_url": "https://github.com/danzig666/Equalyzer",
-    "name": "Equalyzer - Split Polygons into Equal Areas or Parts",
-    "version": "1.6.5",
-    "description": "Branch-aware planar polygon splitting with strictly parallel straight cuts and clickable preview highlighting",
-    "about": "Equalyzer - Split Polygons into Equal Areas or Parts. Select a polygon on the current layer, choose either of the two options (equal area/equal parts) and after processing it creates a memory layer with the expected division.",
-    "tags": [
-      "python",
-      "split",
-      "polygon",
-      "divide"
-    ],
-    "qgis_min": "3.16",
-    "qgis_max": "4.99",
-    "qgis4": true,
-    "experimental": false,
-    "homepage": "https://github.com/danzig666/Equalyzer",
-    "icon": "https://raw.githubusercontent.com/danzig666/Equalyzer/main/icon_area.png",
-    "stars": 0,
-    "pushed": "2026-12-12",
-    "pushed_at": "2026-12-12T01:11:51Z",
-    "fork": null,
-    "release": {
-      "tag": "v1.6.5",
-      "url": "https://github.com/danzig666/Equalyzer/releases/download/v1.6.5/Equalyzer_1.6.5.zip",
       "is_zip": true
     }
   },
@@ -999,30 +1023,6 @@
     "release": {
       "tag": "v1.0.1",
       "url": "https://github.com/danzig666/qgis_autocad_clipboard_importer_plugin/releases/tag/v1.0.1",
-      "is_zip": false
-    }
-  },
-  {
-    "repo": "UpdateFieldsFromExpression",
-    "repo_url": "https://github.com/danzig666/UpdateFieldsFromExpression",
-    "name": "Update Fields From Expression",
-    "version": "1.0.1",
-    "description": "Update selected features by parsing simple assignments (field1 = field2 or field1 = \"literal\"), with a recent-expressions list.",
-    "about": "Update selected features from a compact expression. Unquoted RHS that matches a field name copies from that field (case-insensitive). Quoted strings are used as literals. Remembers recent expressions.",
-    "tags": [],
-    "qgis_min": "3.22",
-    "qgis_max": "4.99",
-    "qgis4": true,
-    "experimental": false,
-    "homepage": "",
-    "icon": "https://raw.githubusercontent.com/danzig666/UpdateFieldsFromExpression/main/icon.png",
-    "stars": 0,
-    "pushed": "2026-09-18",
-    "pushed_at": "2026-09-18T09:22:34Z",
-    "fork": null,
-    "release": {
-      "tag": "v1.0.1",
-      "url": "https://github.com/danzig666/UpdateFieldsFromExpression/releases/tag/v1.0.1",
       "is_zip": false
     }
   },
