@@ -1,29 +1,5 @@
 [
   {
-    "repo": "UpdateFieldsFromExpression",
-    "repo_url": "https://github.com/danzig666/UpdateFieldsFromExpression",
-    "name": "Update Fields From Expression",
-    "version": "1.1.0",
-    "description": "Update selected features by parsing simple assignments (field1 = field2 or field1 = \"literal\"), with a recent-expressions list.",
-    "about": "Update selected features from a compact expression. Unquoted RHS that matches a field name copies from that field (case-insensitive). Quoted strings are used as literals. Remembers recent expressions.",
-    "tags": [],
-    "qgis_min": "3.22",
-    "qgis_max": "4.99",
-    "qgis4": true,
-    "experimental": false,
-    "homepage": "",
-    "icon": "https://raw.githubusercontent.com/danzig666/UpdateFieldsFromExpression/main/icon.png",
-    "stars": 0,
-    "pushed": "2026-12-23",
-    "pushed_at": "2026-12-23T11:34:14Z",
-    "fork": null,
-    "release": {
-      "tag": "v1.1.0",
-      "url": "https://github.com/danzig666/UpdateFieldsFromExpression/releases/download/v1.1.0/UpdateFieldsFromExpression-1.1.0.zip",
-      "is_zip": true
-    }
-  },
-  {
     "repo": "Equalyzer",
     "repo_url": "https://github.com/danzig666/Equalyzer",
     "name": "Equalyzer - Split Polygons into Equal Areas or Parts",
@@ -43,12 +19,68 @@
     "homepage": "https://github.com/danzig666/Equalyzer",
     "icon": "https://raw.githubusercontent.com/danzig666/Equalyzer/main/icon_area.png",
     "stars": 0,
-    "pushed": "2026-12-22",
-    "pushed_at": "2026-12-22T22:45:28Z",
+    "pushed": "2026-12-24",
+    "pushed_at": "2026-12-24T08:11:41Z",
     "fork": null,
     "release": {
       "tag": "v1.6.5",
       "url": "https://github.com/danzig666/Equalyzer/releases/download/v1.6.5/Equalyzer_1.6.5.zip",
+      "is_zip": true
+    }
+  },
+  {
+    "repo": "QGIS-MemoryLayerSaver-Plugin",
+    "repo_url": "https://github.com/danzig666/QGIS-MemoryLayerSaver-Plugin",
+    "name": "Memory Layer Saver (Danzig fork)",
+    "version": "6.2.4",
+    "description": "Makes memory layers persistent. Fork of Memory Layer Saver by Chris Crook and Yoann Quenach de Quivillic.",
+    "about": "This is a fork of Memory Layer Saver, which can be installed next to the original but only one should be enabled (original: https://github.com/YoannQDQ/qgis-memory-layer-saver), by Chris Crook and Yoann Quenach de Quivillic. Please report problems with this version to the fork, not to the original authors.\nMakes memory layers persistent so that they are restored when a project is closed and reopened.\nThe memory provider data is streamed in a portable binary format (QDataStream) and embedded\nin the project attachments (inside the qgz archive, or in attachments.zip for unzipped projects).",
+    "tags": [
+      "memory",
+      "scratch",
+      "persistent"
+    ],
+    "qgis_min": "3.40",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "https://github.com/danzig666/QGIS-MemoryLayerSaver-Plugin",
+    "icon": "https://raw.githubusercontent.com/danzig666/QGIS-MemoryLayerSaver-Plugin/master/MemoryLayerSaverDanzig/icon.svg",
+    "stars": 0,
+    "pushed": "2026-12-23",
+    "pushed_at": "2026-12-23T23:38:19Z",
+    "fork": {
+      "parent": "YoannQDQ/qgis-memory-layer-saver",
+      "parent_url": "https://github.com/YoannQDQ/qgis-memory-layer-saver",
+      "ahead": 16
+    },
+    "release": {
+      "tag": "6.2.4",
+      "url": "https://github.com/danzig666/QGIS-MemoryLayerSaver-Plugin/releases/download/6.2.4/MemoryLayerSaverDanzig-6.2.4.zip",
+      "is_zip": true
+    }
+  },
+  {
+    "repo": "UpdateFieldsFromExpression",
+    "repo_url": "https://github.com/danzig666/UpdateFieldsFromExpression",
+    "name": "Update Fields From Expression",
+    "version": "1.5.0",
+    "description": "Update selected features by parsing simple assignments (field1 = field2 or field1 = \"literal\"), with a recent-expressions list.",
+    "about": "Update selected features from a compact expression. Unquoted RHS that matches a field name copies from that field (case-insensitive). Quoted strings are used as literals. Remembers recent expressions.",
+    "tags": [],
+    "qgis_min": "3.22",
+    "qgis_max": "4.99",
+    "qgis4": true,
+    "experimental": false,
+    "homepage": "",
+    "icon": "https://raw.githubusercontent.com/danzig666/UpdateFieldsFromExpression/main/icon.png",
+    "stars": 0,
+    "pushed": "2026-12-23",
+    "pushed_at": "2026-12-23T23:12:47Z",
+    "fork": null,
+    "release": {
+      "tag": "v1.5.0",
+      "url": "https://github.com/danzig666/UpdateFieldsFromExpression/releases/download/v1.5.0/UpdateFieldsFromExpression-1.5.0.zip",
       "is_zip": true
     }
   },
@@ -552,38 +584,6 @@
     "release": {
       "tag": "v0.8.1",
       "url": "https://github.com/danzig666/qgis-map-themes-evolved/releases/download/v0.8.1/map_themes_evolved-0.8.1.zip",
-      "is_zip": true
-    }
-  },
-  {
-    "repo": "QGIS-MemoryLayerSaver-Plugin",
-    "repo_url": "https://github.com/danzig666/QGIS-MemoryLayerSaver-Plugin",
-    "name": "Memory Layer Saver (Danzig fork)",
-    "version": "6.2.3",
-    "description": "Makes memory layers persistent. Fork of Memory Layer Saver by Chris Crook and Yoann Quenach de Quivillic.",
-    "about": "This is a fork of Memory Layer Saver, which can be installed next to the original but only one should be enabled (original: https://github.com/YoannQDQ/qgis-memory-layer-saver), by Chris Crook and Yoann Quenach de Quivillic. Please report problems with this version to the fork, not to the original authors.\nMakes memory layers persistent so that they are restored when a project is closed and reopened.\nThe memory provider data is streamed in a portable binary format (QDataStream) and embedded\nin the project attachments (inside the qgz archive, or in attachments.zip for unzipped projects).",
-    "tags": [
-      "memory",
-      "scratch",
-      "persistent"
-    ],
-    "qgis_min": "3.40",
-    "qgis_max": "4.99",
-    "qgis4": true,
-    "experimental": false,
-    "homepage": "https://github.com/danzig666/QGIS-MemoryLayerSaver-Plugin",
-    "icon": "https://raw.githubusercontent.com/danzig666/QGIS-MemoryLayerSaver-Plugin/master/MemoryLayerSaverDanzig/icon.svg",
-    "stars": 0,
-    "pushed": "2026-11-09",
-    "pushed_at": "2026-11-09T13:44:37Z",
-    "fork": {
-      "parent": "YoannQDQ/qgis-memory-layer-saver",
-      "parent_url": "https://github.com/YoannQDQ/qgis-memory-layer-saver",
-      "ahead": 14
-    },
-    "release": {
-      "tag": "6.2.3",
-      "url": "https://github.com/danzig666/QGIS-MemoryLayerSaver-Plugin/releases/download/6.2.3/MemoryLayerSaverDanzig-6.2.3.zip",
       "is_zip": true
     }
   },
